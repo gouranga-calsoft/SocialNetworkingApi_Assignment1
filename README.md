@@ -45,3 +45,16 @@ SocialNetworkingApi/
 
 ---
 
+## End Point
+URL: http://localhost:8080/getPostsUploaded?page=1&size=5
+URL: http://localhost:8080/getPostsByUser?postBy=alice
+
+---
+
+## Output
+<img width="758" height="755" alt="image" src="https://github.com/user-attachments/assets/a4a584c8-6d80-4347-8648-b01f2caea440" />
+<img width="727" height="915" alt="image" src="https://github.com/user-attachments/assets/942ad716-26a8-4750-9701-420df009a8a0" />
+
+
+
+
